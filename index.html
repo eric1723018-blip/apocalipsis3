@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apocalipsis 3:5-11</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f6f3ed;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* MENÚ */
+
+        header {
+            background: #202a35;
+            color: white;
+            padding: 16px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 20;
+        }
+
+        .logo {
+            font-size: 19px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #ddd;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 13px;
+        }
+
+        nav a:hover {
+            color: #d4af55;
+        }
+
+        /* PORTADA */
+
+        .portada {
+            min-height: 88vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            padding: 40px 20px;
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    rgba(20, 34, 48, 0.60),
+                    rgba(20, 34, 48, 0.72)
+                ),
+                url("https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=1600&q=80");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .portada-contenido {
+            max-width: 750px;
+        }
+
+        .portada h1 {
+            font-size: 58px;
+            margin-bottom: 18px;
+        }
+
+        .portada p {
+            font-size: 19px;
+        }
+
+        .portada .numero {
+            color: #d8b75f;
+            font-size: 14px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        /* SECCIONES */
+
+        section {
+            padding: 75px 8%;
+        }
+
+        .contenido {
+            max-width: 950px;
+            margin: auto;
+        }
+
+        .titulo {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .titulo h2 {
+            font-size: 31px;
+            margin-bottom: 10px;
+        }
+
+        .linea {
+            width: 45px;
+            height: 3px;
+            background: #bd963b;
+            margin: auto;
+        }
+
+        /* PARTE 1 */
+
+        .parte {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 3px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .parte h3 {
+            color: #947329;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .parte p {
+            margin-bottom: 15px;
+        }
+
+        .explicacion {
+            background: #eee9df;
+            padding: 22px;
+            margin-top: 20px;
+            border-left: 4px solid #bd963b;
+        }
+
+        .explicacion strong {
+            color: #80631f;
+        }
+
+        /* IMAGEN */
+
+        .imagen {
+            height: 390px;
+
+            margin: 20px 0 30px;
+
+            background:
+                linear-gradient(
+                    rgba(20,30,40,0.18),
+                    rgba(20,30,40,0.30)
+                ),
+                url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80");
+
+            background-size: cover;
+            background-position: center;
+
+            border-radius: 3px;
+        }
+
+        /* VERSICULO DESTACADO */
+
+        .destacado {
+            background: #202a35;
+            color: white;
+
+            text-align: center;
+
+            padding: 70px 25px;
+
+            margin: 0;
+        }
+
+        .destacado h2 {
+            color: #d8b75f;
+            font-size: 14px;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        .destacado p {
+            max-width: 800px;
+            margin: auto;
+
+            font-size: 27px;
+            font-style: italic;
+        }
+
+        .destacado span {
+            display: block;
+            color: #ccc;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        /* REFLEXIÓN */
+
+        .reflexion {
+            background: white;
+        }
+
+        .texto-reflexion {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .texto-reflexion p {
+            margin-bottom: 20px;
+        }
+
+        .pregunta {
+            background: #eee9df;
+            padding: 25px;
+
+            margin-top: 30px;
+
+            border-left: 4px solid #bd963b;
+
+            font-style: italic;
+            font-size: 18px;
+        }
+
+        /* APRENDIZAJE */
+
+        .aprendizajes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .tarjeta {
+            background: white;
+            padding: 28px;
+            border: 1px solid #ddd7ca;
+        }
+
+        .tarjeta .numero {
+            color: #a27c27;
+            font-weight: bold;
+        }
+
+        .tarjeta h3 {
+            margin: 12px 0;
+        }
+
+        .tarjeta p {
+            color: #666;
+            font-size: 15px;
+        }
+
+        /* ORACIÓN */
+
+        .oracion {
+            background: #e8e3d9;
+            text-align: center;
+        }
+
+        .oracion-contenido {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .oracion h2 {
+            margin-bottom: 25px;
+        }
+
+        .oracion p {
+            font-size: 17px;
+        }
+
+        /* FINAL */
+
+        .final {
+            background: #202a35;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .final h2 {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .final p {
+            color: #ddd;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .frase {
+            margin-top: 25px !important;
+            color: #d8b75f !important;
+            font-size: 20px !important;
+            font-style: italic;
+        }
+
+        /* PIE */
+
+        footer {
+            background: #151a1f;
+            color: #888;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        /* CELULAR */
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 12px;
+            }
+
+            .portada h1 {
+                font-size: 40px;
+            }
+
+            .portada p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 55px 6%;
+            }
+
+            .imagen {
+                height: 280px;
+            }
+
+            .destacado p {
+                font-size: 21px;
+            }
+
+            .aprendizajes {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- MENÚ -->
+
+    <header>
+
+        <div class="logo">
+            Apocalipsis 3:5-11
+        </div>
+
+        <nav>
+
+            <a href="#inicio">Inicio</a>
+
+            <a href="#lectura">Lectura</a>
+
+            <a href="#reflexion">Reflexión</a>
+
+            <a href="#oracion">Oración</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PORTADA -->
+
+    <section class="portada" id="inicio">
+
+        <div class="portada-contenido">
+
+            <div class="numero">
+                APOCALIPSIS 3:5-11
+            </div>
+
+            <h1>
+                Una puerta abierta
+            </h1>
+
+            <p>
+                Una reflexión sobre la fidelidad,
+                la fe y las oportunidades que Dios pone delante de nosotros.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LECTURA -->
+
+    <section id="lectura">
+
+        <div class="contenido">
+
+            <div class="titulo">
+
+                <h2>
+                    La lectura
+                </h2>
+
+                <div class="linea"></div>
+
+            </div>
+
+
+            <!-- 3:5-7 -->
+
+            <div class="parte">
+
+                <h3>
+                    Apocalipsis 3:5-7
+                </h3>
+
+                <p>
+                    El que venciere será vestido de vestiduras blancas;
+                    y no borraré su nombre del libro de la vida, y confesaré
+                    su nombre delante de mi Padre y delante de sus ángeles.
+                </p>
+
+                <p>
+                    El que tiene oído, oiga lo que el Espíritu dice
+                    a las iglesias.
+                </p>
+
+                <p>
+                    Esto dice el Santo, el Verdadero, el que tiene
+                    la llave de David, el que abre y ninguno cierra,
+                    y cierra y ninguno abre.
+                </p>
+
+                <div class="explicacion">
+
+                    <strong>Explicación:</strong>
+
+                    <p>
+                        En esta parte se habla de permanecer firmes
+                        y de escuchar lo que Dios dice. También se
+                        presenta a Jesús como quien tiene autoridad
+                        para abrir y cerrar puertas.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="imagen"></div>
+
+
+            <!-- 3:8 -->
+
+            <div class="parte">
+
+                <h3>
+                    Apocalipsis 3:8
+                </h3>
+
+                <p>
+                    “He aquí, he puesto delante de ti una puerta abierta,
+                    la cual nadie puede cerrar; porque aunque tienes
+                    poca fuerza, has guardado mi palabra,
+                    y no has negado mi nombre.”
+                </p>
+
+                <div class="explicacion">
+
+                    <strong>Explicación:</strong>
+
+                    <p>
+                        Este es el versículo que más destaca para mí.
+                        La iglesia tenía poca fuerza, pero seguía
+                        siendo fiel. La puerta abierta puede representar
+                        una oportunidad que Dios coloca delante de ellos.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- VERSICULO DESTACADO -->
+
+            <div class="destacado">
+
+                <h2>
+                    VERSÍCULO CENTRAL
+                </h2>
+
+                <p>
+                    “He aquí, he puesto delante de ti una puerta abierta,
+                    la cual nadie puede cerrar.”
+                </p>
+
+                <span>
+                    Apocalipsis 3:8
+                </span>
+
+            </div>
+
+
+            <!-- 3:9-11 -->
+
+            <div class="parte">
+
+                <h3>
+                    Apocalipsis 3:9-11
+                </h3>
+
+                <p>
+                    En estos versículos Jesús reconoce la fidelidad
+                    de la iglesia y habla de la importancia de mantener
+                    lo que ya tienen.
+                </p>
+
+                <p>
+                    También les recuerda que deben permanecer firmes
+                    y no abandonar su fe.
+                </p>
+
+                <div class="explicacion">
+
+                    <strong>Explicación:</strong>
+
+                    <p>
+                        Para mí, esta parte enseña que no basta con
+                        comenzar bien. También hay que tratar de
+                        mantenerse firme cuando aparecen dificultades.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REFLEXIÓN -->
+
+    <section class="reflexion" id="reflexion">
+
+        <div class="texto-reflexion">
+
+            <div class="titulo">
+
+                <h2>
+                    Mi reflexión
+                </h2>
+
+                <div class="linea"></div>
+
+            </div>
+
+            <p>
+                Lo que más me llamó la atención de estos versículos
+                es que Jesús dice que la iglesia tenía poca fuerza.
+                Aun así, reconoce que había permanecido fiel.
+            </p>
+
+            <p>
+                Creo que esto también nos puede pasar. A veces
+                pensamos que necesitamos ser muy fuertes o tener
+                todo claro para poder hacer algo.
+            </p>
+
+            <p>
+                Pero este pasaje me hace pensar que no siempre es así.
+                Podemos tener dificultades y aun así seguir adelante.
+            </p>
+
+            <p>
+                La puerta abierta también me hace pensar en las
+                oportunidades. Puede aparecer una oportunidad para
+                mejorar, ayudar a alguien, tomar una buena decisión
+                o acercarnos más a Dios.
+            </p>
+
+            <p>
+                Lo importante es no dejar que el miedo nos haga
+                abandonar antes de intentarlo.
+            </p>
+
+
+            <div class="pregunta">
+
+                ¿Qué oportunidad podría estar dejando pasar
+                solamente porque tengo miedo?
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- APRENDIZAJES -->
+
+    <section>
+
+        <div class="contenido">
+
+            <div class="titulo">
+
+                <h2>
+                    Lo que aprendí
+                </h2>
+
+                <div class="linea"></div>
+
+            </div>
+
+
+            <div class="aprendizajes">
+
+
+                <div class="tarjeta">
+
+                    <div class="numero">
+                        01
+                    </div>
+
+                    <h3>
+                        Mantenerme firme
+                    </h3>
+
+                    <p>
+                        Aunque las cosas sean difíciles, puedo
+                        intentar no abandonar lo que considero correcto.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta">
+
+                    <div class="numero">
+                        02
+                    </div>
+
+                    <h3>
+                        Confiar
+                    </h3>
+
+                    <p>
+                        No necesito saber exactamente qué va a pasar
+                        para seguir teniendo fe.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta">
+
+                    <div class="numero">
+                        03
+                    </div>
+
+                    <h3>
+                        Aprovechar
+                    </h3>
+
+                    <p>
+                        Cuando aparece una buena oportunidad,
+                        no debería dejar que el miedo decida por mí.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ORACIÓN -->
+
+    <section class="oracion" id="oracion">
+
+        <div class="oracion-contenido">
+
+            <div class="titulo">
+
+                <h2>
+                    Oración
+                </h2>
+
+                <div class="linea"></div>
+
+            </div>
+
+            <p>
+                Dios, gracias por estar con nosotros incluso cuando
+                sentimos que tenemos pocas fuerzas. Ayúdanos a seguir
+                adelante, a confiar en ti y a reconocer las oportunidades
+                que pones delante de nosotros.
+            </p>
+
+            <p>
+                Ayúdanos también a mantenernos firmes cuando las cosas
+                sean difíciles y a no dejar que el miedo nos aparte
+                de lo bueno. Amén.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL -->
+
+    <section class="final">
+
+        <h2>
+            Una puerta abierta
+        </h2>
+
+        <p>
+            Apocalipsis 3:5-11 nos recuerda que incluso cuando
+            sentimos que tenemos pocas fuerzas, podemos permanecer
+            firmes y seguir confiando.
+        </p>
+
+        <p class="frase">
+            “He aquí, he puesto delante de ti una puerta abierta.”
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            Apocalipsis 3:5-11
+        </p>
+
+        <p>
+            Reflexión bíblica
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
